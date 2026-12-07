@@ -59,24 +59,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/lr3mon/DiskBloom">DiskBloom</a></h3>
+      <h3><a href="https://github.com/StudioQ-dev/DiskBloom">DiskBloom</a></h3>
       Mac 저장 공간을 원형 차트로 보여주는 앱이에요. 파일 정보는 Mac 밖으로 나가지 않아요.
       <br><br><sub>Swift · SwiftUI · macOS 14+</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/lr3mon/anchor">anchor</a></h3>
+      <h3><a href="https://github.com/StudioQ-dev/anchor">anchor</a></h3>
       왜 그렇게 정했는지 적어두는 결정 기록 도구예요. 메뉴바 앱과 CLI가 같은 기록을 써요.
       <br><br><sub>Swift · SQLite · <code>brew install lr3mon/tap/anchor</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/lr3mon/Korean-job-search">Korean-job-search</a></h3>
+      <h3><a href="https://github.com/StudioQ-dev/Korean-job-search">Korean-job-search</a></h3>
       공고 찾기부터 지원서, 면접 준비까지 AI 에이전트랑 같이 하는 취업 준비 작업 공간이에요.
       <br><br><sub>Python · Agent Skills</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/lr3mon/hookcut48">hookcut48</a></h3>
+      <h3><a href="https://github.com/StudioQ-dev/hookcut48">hookcut48</a></h3>
       작은 온라인 브랜드용 광고 소재 제작 서비스를 팔아 보려고 만든 판매 페이지예요.
       <br><br><sub>Python · HTML</sub>
     </td>

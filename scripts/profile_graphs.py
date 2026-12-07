@@ -2,7 +2,8 @@
 """GitHub 프로필 README용 그래프 생성기 (표준 라이브러리만 사용).
 
 GitHub GraphQL API에서 기여 캘린더와 공개 저장소 언어 정보를 읽어
-assets/stats/ 아래에 SVG 네 장을 그립니다.
+assets/stats/ 아래에 SVG 네 장을 그립니다. 공개 저장소는 개인 계정의 것과
+--org로 준 조직(기본 StudioQ-dev)의 것을 함께 셉니다.
 
   overview.svg   3D 기여 캘린더 + 핵심 지표
   weekday.svg    요일별 활동 (7각형 레이더)
@@ -10,7 +11,7 @@ assets/stats/ 아래에 SVG 네 장을 그립니다.
   monthly.svg    최근 12개월 흐름
 
 사용법:
-  GH_TOKEN=... python3 scripts/profile_graphs.py --login lr3mon --out assets/stats
+  GH_TOKEN=... python3 scripts/profile_graphs.py --login lr3mon --org StudioQ-dev --out assets/stats
   python3 scripts/profile_graphs.py --data data.json --out /tmp/preview   # 저장된 데이터로 그리기
 """
 
@@ -66,11 +67,28 @@ query($login: String!) {
 }
 """
 
+ORG_QUERY = """
+query($org: String!) {
+  organization(login: $org) {
+    repositories(isFork: false, privacy: PUBLIC, first: 100) {
+      nodes {
+        name
+        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+          edges { size node { name color } }
+        }
+      }
+    }
+  }
+}
+"""
+
+DEFAULT_ORGS = "StudioQ-dev"  # 쉼표로 여러 개. PROFILE_ORGS 환경 변수가 있으면 그것을 씁니다
+
 
 # ---------------------------------------------------------------- data
 
-def fetch(login: str, token: str) -> dict:
-    body = json.dumps({"query": QUERY, "variables": {"login": login}}).encode()
+def graphql(query: str, variables: dict, token: str) -> dict:
+    body = json.dumps({"query": query, "variables": variables}).encode()
     req = urllib.request.Request(
         "https://api.github.com/graphql",
         data=body,
@@ -84,7 +102,11 @@ def fetch(login: str, token: str) -> dict:
         payload = json.load(resp)
     if payload.get("errors"):
         raise SystemExit(f"GraphQL error: {payload['errors']}")
-    user = payload["data"]["user"]
+    return payload["data"]
+
+
+def fetch(login: str, orgs: list[str], token: str) -> dict:
+    user = graphql(QUERY, {"login": login}, token)["user"]
 
     days = [
         {"date": d["date"], "count": d["contributionCount"]}
@@ -92,10 +114,18 @@ def fetch(login: str, token: str) -> dict:
         for d in week["contributionDays"]
     ]
 
+    # 개인 계정의 공개 저장소에 조직(StudioQ-dev 등)으로 옮긴 공개 저장소를 더합니다
+    nodes = list(user["repositories"]["nodes"])
+    for org in orgs:
+        org_data = graphql(ORG_QUERY, {"org": org}, token)["organization"]
+        if org_data is None:
+            raise SystemExit(f"조직을 찾을 수 없습니다: {org}")
+        nodes += org_data["repositories"]["nodes"]
+
     langs: dict[str, dict] = {}
     repos = 0
-    for repo in user["repositories"]["nodes"]:
-        if repo["name"].lower() == login.lower():  # 프로필 저장소 자체는 제외
+    for repo in nodes:
+        if repo["name"].lower() in (login.lower(), ".github"):  # 프로필 저장소는 제외
             continue
         repos += 1
         for edge in repo["languages"]["edges"]:
@@ -105,6 +135,7 @@ def fetch(login: str, token: str) -> dict:
 
     return {
         "login": login,
+        "orgs": orgs,
         "generated": dt.datetime.now(KST).date().isoformat(),
         "days": days,
         "languages": sorted(langs.values(), key=lambda x: -x["size"]),
@@ -456,6 +487,8 @@ def render_monthly(data: dict, st: dict) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--login", default=os.environ.get("PROFILE_LOGIN", "lr3mon"))
+    ap.add_argument("--org", action="append", dest="orgs",
+                    help="공개 저장소를 함께 셀 조직. 여러 번 쓸 수 있습니다 (기본: PROFILE_ORGS 또는 StudioQ-dev)")
     ap.add_argument("--out", default="assets/stats")
     ap.add_argument("--data", help="API 대신 이 JSON 파일로 그립니다")
     ap.add_argument("--dump", help="가져온 데이터를 JSON으로 저장합니다")
@@ -469,7 +502,10 @@ def main() -> int:
         if not token:
             print("GH_TOKEN 또는 GITHUB_TOKEN 환경 변수가 필요합니다.", file=sys.stderr)
             return 1
-        data = fetch(args.login, token)
+        orgs = args.orgs
+        if orgs is None:
+            orgs = [o.strip() for o in os.environ.get("PROFILE_ORGS", DEFAULT_ORGS).split(",") if o.strip()]
+        data = fetch(args.login, orgs, token)
     if args.dump:
         with open(args.dump, "w", encoding="utf-8") as fh:
             json.dump(data, fh, ensure_ascii=False, indent=1)
