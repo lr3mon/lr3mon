@@ -4,9 +4,6 @@
 
 ### 안녕하세요, 1030.fx입니다.
 
-서울에서 1인 스튜디오 <a href="https://studioq.dev"><b>StudioQ</b></a>를 하고 있어요.<br>
-기획부터 디자인, 개발까지 혼자 해요.
-
 <br>
 
 ## StudioQ
