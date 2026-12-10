@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="540" viewBox="0 0 640 540" role="img" aria-labelledby="title desc" xml:lang="ko">
   <title id="title">요일별</title>
-  <desc id="desc">요일별 기여 수 7각형 레이더. 월 281, 화 407, 수 347, 목 295, 금 327, 토 106, 일 154</desc>
+  <desc id="desc">요일별 기여 수 7각형 레이더. 월 281, 화 407, 수 352, 목 295, 금 327, 토 106, 일 154</desc>
   <style>text { font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; } .mono { font-family: 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }</style>
 
   <rect width="640" height="540" rx="20" fill="#0F1218"/>
@@ -18,10 +18,10 @@
   <path d="M320 292L260.1 416.3" stroke="#232B36"/>
   <path d="M320 292L185.5 322.7" stroke="#232B36"/>
   <path d="M320 292L212.1 206" stroke="#232B36"/>
-  <polygon points="320,196.7 427.9,206 434.7,318.2 363.4,382.1 271.9,391.9 285,300 279.2,259.4" fill="#6667AB" fill-opacity=".32" stroke="#8F90D4" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="320,196.7 427.9,206 436.4,318.6 363.4,382.1 271.9,391.9 285,300 279.2,259.4" fill="#6667AB" fill-opacity=".32" stroke="#8F90D4" stroke-width="2.2" stroke-linejoin="round"/>
   <circle cx="320" cy="196.7" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
   <circle cx="427.9" cy="206" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
-  <circle cx="434.7" cy="318.2" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
+  <circle cx="436.4" cy="318.6" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
   <circle cx="363.4" cy="382.1" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
   <circle cx="271.9" cy="391.9" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
   <circle cx="285" cy="300" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
@@ -31,7 +31,7 @@
   <text x="448.2" y="175.7" font-size="16" fill="#E8ECF1" font-weight="600" text-anchor="start">화</text>
   <text x="448.2" y="193.7" font-size="13" fill="#6B7787" text-anchor="start">407건</text>
   <text x="479.9" y="326.5" font-size="16" fill="#E8ECF1" font-weight="600" text-anchor="start">수</text>
-  <text x="479.9" y="344.5" font-size="13" fill="#6B7787" text-anchor="start">347건</text>
+  <text x="479.9" y="344.5" font-size="13" fill="#6B7787" text-anchor="start">352건</text>
   <text x="391.2" y="449.8" font-size="16" fill="#E8ECF1" font-weight="600" text-anchor="start">목</text>
   <text x="391.2" y="467.8" font-size="13" fill="#6B7787" text-anchor="start">295건</text>
   <text x="248.8" y="449.8" font-size="16" fill="#E8ECF1" font-weight="600" text-anchor="end">금</text>
