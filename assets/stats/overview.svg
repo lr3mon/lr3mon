@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-labelledby="title desc" xml:lang="ko">
   <title id="title">지난 1년 GitHub 기여</title>
-  <desc id="desc">지난 1년 GitHub 기여 1976건을 3D 캘린더로 표현. 최장 연속 24일, 기록을 남긴 날 177일.</desc>
+  <desc id="desc">지난 1년 GitHub 기여 1981건을 3D 캘린더로 표현. 최장 연속 24일, 기록을 남긴 날 178일.</desc>
   <style>text { font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; } .mono { font-family: 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }</style>
 
   <rect width="1280" height="560" rx="20" fill="#0F1218"/>
@@ -670,7 +670,9 @@
     <polygon points="918.9,466.2 934.2,468.9 934.2,442.8 918.9,440.1" fill="#1D1E34"/>
     <polygon points="941,463.2 934.2,468.9 934.2,442.8 941,437" fill="#2B2C4C"/>
     <polygon points="925.7,434.3 941,437 934.2,442.8 918.9,440.1" fill="#46477B"/>
-    <polygon points="1132.5,462.3 1147.8,465 1141,470.7 1125.7,468" fill="#1B1E27"/>
+    <polygon points="1125.7,468 1141,470.7 1141,448.5 1125.7,445.7" fill="#1D1E34"/>
+    <polygon points="1147.8,465 1141,470.7 1141,448.5 1147.8,442.7" fill="#2B2C4C"/>
+    <polygon points="1132.5,440 1147.8,442.7 1141,448.5 1125.7,445.7" fill="#46477B"/>
     <polygon points="1078.8,468.4 1094.1,471.1 1094.1,446.9 1078.8,444.2" fill="#1D1E34"/>
     <polygon points="1100.9,465.4 1094.1,471.1 1094.1,446.9 1100.9,441.1" fill="#2B2C4C"/>
     <polygon points="1085.6,438.4 1100.9,441.1 1094.1,446.9 1078.8,444.2" fill="#46477B"/>
@@ -746,7 +748,7 @@
   <text x="950.9" y="486.3" font-size="12" fill="#6B7787">11월</text>
   <text x="1027.7" y="499.9" font-size="12" fill="#6B7787">12월</text>
   <text x="56" y="122" font-size="14" fill="#6B7787">지난 1년 기여</text>
-  <text x="56" y="166" fill="#F3F5F8" font-size="40" font-weight="700" letter-spacing="-1">1,976<tspan font-size="16" font-weight="500" fill="#A3ACBA" dx="6">건</tspan></text>
+  <text x="56" y="166" fill="#F3F5F8" font-size="40" font-weight="700" letter-spacing="-1">1,981<tspan font-size="16" font-weight="500" fill="#A3ACBA" dx="6">건</tspan></text>
   <path d="M320 112V170" stroke="#232B36"/>
   <text x="348" y="122" font-size="14" fill="#6B7787">가장 많이 남긴 날</text>
   <text x="348" y="166" fill="#F3F5F8" font-size="40" font-weight="700" letter-spacing="-1">74<tspan font-size="16" font-weight="500" fill="#A3ACBA" dx="6">건 · 11월 18일</tspan></text>
@@ -755,7 +757,7 @@
   <text x="640" y="166" fill="#F3F5F8" font-size="40" font-weight="700" letter-spacing="-1">24<tspan font-size="16" font-weight="500" fill="#A3ACBA" dx="6">일</tspan></text>
   <path d="M904 112V170" stroke="#232B36"/>
   <text x="932" y="122" font-size="14" fill="#6B7787">기록을 남긴 날</text>
-  <text x="932" y="166" fill="#F3F5F8" font-size="40" font-weight="700" letter-spacing="-1">177<tspan font-size="16" font-weight="500" fill="#A3ACBA" dx="6">일</tspan></text>
+  <text x="932" y="166" fill="#F3F5F8" font-size="40" font-weight="700" letter-spacing="-1">178<tspan font-size="16" font-weight="500" fill="#A3ACBA" dx="6">일</tspan></text>
   <text x="56" y="527" font-size="12" fill="#6B7787">적음</text>
   <rect x="90" y="516" width="13" height="13" rx="3" fill="#1B1E27"/>
   <rect x="108" y="516" width="13" height="13" rx="3" fill="#2F3052"/>
@@ -763,5 +765,5 @@
   <rect x="144" y="516" width="13" height="13" rx="3" fill="#6667AB"/>
   <rect x="162" y="516" width="13" height="13" rx="3" fill="#9596D6"/>
   <text x="186" y="527" font-size="12" fill="#6B7787">많음</text>
-  <text x="1224" y="56" font-size="12" fill="#6B7787" text-anchor="end">2026-12-22 기준</text>
+  <text x="1224" y="56" font-size="12" fill="#6B7787" text-anchor="end">2026-12-23 기준</text>
 </svg>
