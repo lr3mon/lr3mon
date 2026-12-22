@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="540" viewBox="0 0 640 540" role="img" aria-labelledby="title desc" xml:lang="ko">
   <title id="title">언어</title>
-  <desc id="desc">공개 저장소 언어 비중 레이더. Python 45.0%, Swift 29.5%, TypeScript 6.6%, Rust 5.8%, JavaScript 4.0%, CSS 3.6%</desc>
+  <desc id="desc">공개 저장소 언어 비중 레이더. Python 48.4%, Swift 27.7%, TypeScript 6.2%, Rust 5.5%, JavaScript 3.7%, CSS 3.4%</desc>
   <style>text { font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; } .mono { font-family: 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }</style>
 
   <rect width="640" height="540" rx="20" fill="#0F1218"/>
@@ -17,24 +17,24 @@
   <path d="M320 292L320 430" stroke="#232B36"/>
   <path d="M320 292L200.5 361" stroke="#232B36"/>
   <path d="M320 292L200.5 223" stroke="#232B36"/>
-  <polygon points="320,154 416.8,236.1 365.7,318.4 320,341.8 284.6,312.4 286.1,272.4" fill="#6667AB" fill-opacity=".32" stroke="#8F90D4" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="320,154 410.4,239.8 362.7,316.6 320,338.4 286.9,311.1 288.3,273.7" fill="#6667AB" fill-opacity=".32" stroke="#8F90D4" stroke-width="2.2" stroke-linejoin="round"/>
   <circle cx="320" cy="154" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
-  <circle cx="416.8" cy="236.1" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
-  <circle cx="365.7" cy="318.4" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
-  <circle cx="320" cy="341.8" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
-  <circle cx="284.6" cy="312.4" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
-  <circle cx="286.1" cy="272.4" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
+  <circle cx="410.4" cy="239.8" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
+  <circle cx="362.7" cy="316.6" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
+  <circle cx="320" cy="338.4" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
+  <circle cx="286.9" cy="311.1" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
+  <circle cx="288.3" cy="273.7" r="5" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
   <text x="320" y="114" font-size="16" fill="#E8ECF1" font-weight="600" text-anchor="middle">Python</text>
-  <text x="320" y="132" font-size="13" fill="#6B7787" text-anchor="middle">45.0%</text>
+  <text x="320" y="132" font-size="13" fill="#6B7787" text-anchor="middle">48.4%</text>
   <text x="462" y="208" font-size="16" fill="#E8ECF1" font-weight="600" text-anchor="start">Swift</text>
-  <text x="462" y="226" font-size="13" fill="#6B7787" text-anchor="start">29.5%</text>
+  <text x="462" y="226" font-size="13" fill="#6B7787" text-anchor="start">27.7%</text>
   <text x="462" y="372" font-size="16" fill="#E8ECF1" font-weight="600" text-anchor="start">TypeScript</text>
-  <text x="462" y="390" font-size="13" fill="#6B7787" text-anchor="start">6.6%</text>
+  <text x="462" y="390" font-size="13" fill="#6B7787" text-anchor="start">6.2%</text>
   <text x="320" y="466" font-size="16" fill="#E8ECF1" font-weight="600" text-anchor="middle">Rust</text>
-  <text x="320" y="484" font-size="13" fill="#6B7787" text-anchor="middle">5.8%</text>
+  <text x="320" y="484" font-size="13" fill="#6B7787" text-anchor="middle">5.5%</text>
   <text x="178" y="372" font-size="16" fill="#E8ECF1" font-weight="600" text-anchor="end">JavaScript</text>
-  <text x="178" y="390" font-size="13" fill="#6B7787" text-anchor="end">4.0%</text>
+  <text x="178" y="390" font-size="13" fill="#6B7787" text-anchor="end">3.7%</text>
   <text x="178" y="208" font-size="16" fill="#E8ECF1" font-weight="600" text-anchor="end">CSS</text>
-  <text x="178" y="226" font-size="13" fill="#6B7787" text-anchor="end">3.6%</text>
-  <text x="40" y="516" font-size="13" fill="#6B7787">공개 저장소 12곳 기준</text>
+  <text x="178" y="226" font-size="13" fill="#6B7787" text-anchor="end">3.4%</text>
+  <text x="40" y="516" font-size="13" fill="#6B7787">공개 저장소 13곳 기준</text>
 </svg>
