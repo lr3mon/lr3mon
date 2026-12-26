@@ -738,6 +738,7 @@
     <polygon points="1072.5,493.4 1087.8,496.1 1087.8,465 1072.5,462.2" fill="#1D1E34"/>
     <polygon points="1094.6,490.4 1087.8,496.1 1087.8,465 1094.6,459.2" fill="#2B2C4C"/>
     <polygon points="1079.3,456.5 1094.6,459.2 1087.8,465 1072.5,462.2" fill="#46477B"/>
+    <polygon points="1098.5,491.1 1113.8,493.8 1107,499.5 1091.7,496.8" fill="#1B1E27"/>
   </g>
   <text x="130.5" y="283.6" font-size="12" fill="#6B7787" text-anchor="end">월</text>
   <text x="113.5" y="298" font-size="12" fill="#6B7787" text-anchor="end">수</text>
@@ -772,5 +773,5 @@
   <rect x="144" y="516" width="13" height="13" rx="3" fill="#6667AB"/>
   <rect x="162" y="516" width="13" height="13" rx="3" fill="#9596D6"/>
   <text x="186" y="527" font-size="12" fill="#6B7787">많음</text>
-  <text x="1224" y="56" font-size="12" fill="#6B7787" text-anchor="end">2026-12-26 기준</text>
+  <text x="1224" y="56" font-size="12" fill="#6B7787" text-anchor="end">2026-12-27 기준</text>
 </svg>
