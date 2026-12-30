@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc" xml:lang="ko">
   <title id="title">월별 기여</title>
-  <desc id="desc">최근 12개월 월별 기여 수: 1월 94, 2월 23, 3월 94, 4월 30, 5월 127, 6월 14, 7월 42, 8월 247, 9월 256, 10월 293, 11월 371, 12월 422</desc>
+  <desc id="desc">최근 12개월 월별 기여 수: 1월 94, 2월 23, 3월 94, 4월 30, 5월 127, 6월 14, 7월 42, 8월 247, 9월 256, 10월 293, 11월 371, 12월 459</desc>
   <style>text { font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; } .mono { font-family: 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }</style>
   <defs><linearGradient id="mfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6667AB" stop-opacity=".45"/><stop offset="1" stop-color="#6667AB" stop-opacity="0"/></linearGradient></defs>
   <rect width="1280" height="360" rx="20" fill="#0F1218"/>
   <rect x="56" y="45" width="10" height="10" rx="2.5" fill="#6667AB"/>
   <text x="76" y="56" font-size="22" fill="#F3F5F8" font-weight="700">월별</text>
   <text x="56" y="84" font-size="14" fill="#6B7787">최근 12개월 기여</text>
-  <text x="1224" y="46" font-size="28" fill="#F3F5F8" font-weight="700" text-anchor="end">2,013건</text>
-  <text x="1224" y="72" font-size="13" fill="#6B7787" text-anchor="end">12개월 합계 · 월평균 168건</text>
+  <text x="1224" y="46" font-size="28" fill="#F3F5F8" font-weight="700" text-anchor="end">2,050건</text>
+  <text x="1224" y="72" font-size="13" fill="#6B7787" text-anchor="end">12개월 합계 · 월평균 171건</text>
   <path d="M96 284H1216" stroke="#232B36"/>
   <text x="80" y="288" font-size="12" fill="#6B7787" text-anchor="end">0</text>
   <path d="M96 203H1216" stroke="#232B36" stroke-dasharray="3 5"/>
   <text x="80" y="207" font-size="12" fill="#6B7787" text-anchor="end">250</text>
   <path d="M96 122H1216" stroke="#232B36" stroke-dasharray="3 5"/>
   <text x="80" y="126" font-size="12" fill="#6B7787" text-anchor="end">500</text>
-  <path d="M96 253.5 C113 257.4 163.9 276.5 197.8 276.5 C231.8 276.5 265.7 253.9 299.6 253.5 C333.6 253.2 367.5 276.1 401.5 274.3 C435.4 272.5 469.3 242 503.3 242.9 C537.2 243.7 571.2 274.9 605.1 279.5 C639 284 673 283 706.9 270.4 C740.8 257.8 774.8 215.5 808.7 204 C842.7 192.4 876.6 203.5 910.5 201.1 C944.5 198.6 978.4 195.3 1012.4 189.1 C1046.3 182.9 1080.2 170.8 1114.2 163.8 C1148.1 156.8 1199 150 1216 147.3 L1216 284 L96 284 Z" fill="url(#mfill)"/>
-  <path d="M96 253.5 C113 257.4 163.9 276.5 197.8 276.5 C231.8 276.5 265.7 253.9 299.6 253.5 C333.6 253.2 367.5 276.1 401.5 274.3 C435.4 272.5 469.3 242 503.3 242.9 C537.2 243.7 571.2 274.9 605.1 279.5 C639 284 673 283 706.9 270.4 C740.8 257.8 774.8 215.5 808.7 204 C842.7 192.4 876.6 203.5 910.5 201.1 C944.5 198.6 978.4 195.3 1012.4 189.1 C1046.3 182.9 1080.2 170.8 1114.2 163.8 C1148.1 156.8 1199 150 1216 147.3" fill="none" stroke="#8F90D4" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M96 253.5 C113 257.4 163.9 276.5 197.8 276.5 C231.8 276.5 265.7 253.9 299.6 253.5 C333.6 253.2 367.5 276.1 401.5 274.3 C435.4 272.5 469.3 242 503.3 242.9 C537.2 243.7 571.2 274.9 605.1 279.5 C639 284 673 283 706.9 270.4 C740.8 257.8 774.8 215.5 808.7 204 C842.7 192.4 876.6 203.5 910.5 201.1 C944.5 198.6 978.4 195.3 1012.4 189.1 C1046.3 182.9 1080.2 172.8 1114.2 163.8 C1148.1 154.8 1199 140 1216 135.3 L1216 284 L96 284 Z" fill="url(#mfill)"/>
+  <path d="M96 253.5 C113 257.4 163.9 276.5 197.8 276.5 C231.8 276.5 265.7 253.9 299.6 253.5 C333.6 253.2 367.5 276.1 401.5 274.3 C435.4 272.5 469.3 242 503.3 242.9 C537.2 243.7 571.2 274.9 605.1 279.5 C639 284 673 283 706.9 270.4 C740.8 257.8 774.8 215.5 808.7 204 C842.7 192.4 876.6 203.5 910.5 201.1 C944.5 198.6 978.4 195.3 1012.4 189.1 C1046.3 182.9 1080.2 172.8 1114.2 163.8 C1148.1 154.8 1199 140 1216 135.3" fill="none" stroke="#8F90D4" stroke-width="2.5" stroke-linecap="round"/>
   <circle cx="96" cy="253.5" r="4" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
   <text x="96" y="239.5" font-size="12" fill="#A3ACBA" text-anchor="middle">94</text>
   <text x="96" y="312" font-size="13" fill="#A3ACBA" text-anchor="middle">1월</text>
@@ -51,7 +51,7 @@
   <circle cx="1114.2" cy="163.8" r="4" fill="#8F90D4" stroke="#0F1218" stroke-width="2"/>
   <text x="1114.2" y="149.8" font-size="12" fill="#A3ACBA" text-anchor="middle">371</text>
   <text x="1114.2" y="312" font-size="13" fill="#A3ACBA" text-anchor="middle">11월</text>
-  <circle cx="1216" cy="147.3" r="6" fill="#F3F5F8" stroke="#0F1218" stroke-width="2"/>
-  <text x="1216" y="133.3" font-size="13" fill="#F3F5F8" font-weight="700" text-anchor="middle">422</text>
+  <circle cx="1216" cy="135.3" r="6" fill="#F3F5F8" stroke="#0F1218" stroke-width="2"/>
+  <text x="1216" y="121.3" font-size="13" fill="#F3F5F8" font-weight="700" text-anchor="middle">459</text>
   <text x="1216" y="312" font-size="13" fill="#A3ACBA" text-anchor="middle">12월</text>
 </svg>
